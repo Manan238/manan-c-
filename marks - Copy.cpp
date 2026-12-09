@@ -15,8 +15,8 @@ class student
 };
 int main()
 { student s1;
-s1.name = "aashutosh";
-s1.rollno = 44;
+s1.name = "manan";
+s1.rollno = 49;
 s1.english_marks = 85.5;
 s1.maths_marks = 90.0;
 s1.physics_marks = 88.5;

@@ -1,0 +1,17 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+int roll;
+string name;
+float m1,m2,m3,tot,per;
+cout<<"enter roll and name ";
+cin>>roll>>name;
+cout<<"enter 3 marks ";
+cin>>m1>>m2>>m3;
+tot=m1+m2+m3;
+per=tot/3;
+cout<<"roll="<<roll<<" name="<<name<<endl;
+cout<<"total="<<tot<<" percentage="<<per;
+return 0;
+}
